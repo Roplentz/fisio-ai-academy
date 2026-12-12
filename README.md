@@ -23,3 +23,9 @@ Acesse http://localhost:3000.
 ## Custos
 
 Desenvolvimento local gratuito; serviços de nuvem devem permanecer dentro dos limites gratuitos.
+
+## Conteúdo incorporado (reorganização, dez/2026)
+
+- `public/labs/anatomia-lombar/`: laboratório de anatomia lombar que vivia no repositório `fisio-ia-academy`. Abre em `/labs/anatomia-lombar/index.html`.
+- `legacy/fisiohub-academy-ui/`: UI original da FisioHub Academy, vinda do `Fisio-Hub`, como referência de design.
+- `docs/fisiohub-academy-mvp-proposal.md`: proposta de produto do MVP.
